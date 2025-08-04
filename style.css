@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --bg-color: 
+}
+
+body{
+    height: 100vh;
+    display: grid;
+    place-content: center;
+    background-color:white
+}
+
+.container1{
+    display: grid;
+    gap: 12px;
+}
+
+.container1 input{
+    font-size: 2rem;
+    text-align: left;
+}
+
+.container1 button{
+    padding: 12px;
+}
+
+.container-botoes{
+    display: grid;
+    grid-template-areas: 
+    "f1 f2";
+    gap: 10px;
+    grid-template-rows: repeat(2, 10vh);
+    align-items: center;
+}
+
+    
+
+
